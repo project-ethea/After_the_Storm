@@ -17,6 +17,11 @@ Version 1.0.1+dev:
 * Terrains:
   * Moved Blood terrains to Naia.
 
+* Units:
+  * Fixed Shaxthal Custodian Drone firefly rain attack animation missing its
+    south-facing variation due to a copy-paste error (reported in
+    <https://r.wesnoth.org/p707055>).
+
 
 Version 1.0.1:
 --------------
